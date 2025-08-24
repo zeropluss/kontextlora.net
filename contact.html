@@ -45,29 +45,85 @@
                 <div class="content-wrapper">
                     
         <h1>お問い合わせ</h1>
-        <p>ご質問やご意見がございましたら、以下の方法でお気軽にお問い合わせください。</p>
+        <p>kontextlora.netをご利用いただき、ありがとうございます。ご質問、ご意見、ご提案、技術的サポートが必要な場合は、以下の方法でお気軽にお問い合わせください。私たちは皆様からのフィードバックを大切にし、より良いサービス提供のために活用させていただいております。</p>
+        
         <div class="contact-info">
             <h2>連絡先情報</h2>
             <p><strong>メールアドレス：</strong> info@kontextlora.net</p>
-            <p><strong>対応時間：</strong> 平日 9:00-17:00（日本時間）</p>
+            <p><strong>技術サポート：</strong> support@kontextlora.net</p>
+            <p><strong>パートナーシップ：</strong> partner@kontextlora.net</p>
+            <p><strong>対応時間：</strong> 平日 9:00-18:00（日本時間）</p>
+            <p><strong>休業日：</strong> 土日祝日、年末年始</p>
+            <p><strong>平均返信時間：</strong> 24時間以内（営業日のみ）</p>
         </div>
+
+        <div class="contact-info">
+            <h2>よくあるお問い合わせ</h2>
+            <ul>
+                <li><strong>ゲームが正常に動作しない場合：</strong> ブラウザの更新、キャッシュのクリア、別のブラウザでの試行をお試しください</li>
+                <li><strong>新しいゲームのリクエスト：</strong> 喜んで検討させていただきます。詳細をお聞かせください</li>
+                <li><strong>技術的な問題：</strong> 使用ブラウザ、デバイス、問題の詳細をお知らせください</li>
+                <li><strong>広告に関するお問い合わせ：</strong> 広告の表示や内容についてのご質問をお受けします</li>
+                <li><strong>プライバシーに関する質問：</strong> データ使用について詳しくお答えします</li>
+            </ul>
+        </div>
+        
         <div class="contact-form">
             <h2>お問い合わせフォーム</h2>
-            <form>
+            <p>以下のフォームに必要事項をご記入の上、送信してください。お急ぎの場合は、メールで直接ご連絡いただくことも可能です。</p>
+            <form method="post" action="#" id="contact-form">
                 <div class="form-group">
-                    <label for="name">お名前</label>
-                    <input type="text" id="name" name="name" required>
+                    <label for="name">お名前 *</label>
+                    <input type="text" id="name" name="name" required placeholder="山田太郎">
                 </div>
                 <div class="form-group">
-                    <label for="email">メールアドレス</label>
-                    <input type="email" id="email" name="email" required>
+                    <label for="email">メールアドレス *</label>
+                    <input type="email" id="email" name="email" required placeholder="example@email.com">
                 </div>
                 <div class="form-group">
-                    <label for="message">お問い合わせ内容</label>
-                    <textarea id="message" name="message" rows="5" required></textarea>
+                    <label for="subject">件名 *</label>
+                    <select id="subject" name="subject" required>
+                        <option value="">選択してください</option>
+                        <option value="general">一般的なお問い合わせ</option>
+                        <option value="technical">技術的サポート</option>
+                        <option value="game-request">ゲームリクエスト</option>
+                        <option value="bug-report">バグ報告</option>
+                        <option value="partnership">パートナーシップ</option>
+                        <option value="privacy">プライバシー関連</option>
+                        <option value="other">その他</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">お問い合わせ内容 *</label>
+                    <textarea id="message" name="message" rows="6" required placeholder="詳細な内容をお書きください。技術的な問題の場合は、使用ブラウザやデバイスの情報もお知らせください。"></textarea>
+                </div>
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox" name="privacy-agreement" required>
+                        <a href="privacy-policy.html" target="_blank">プライバシーポリシー</a>に同意します
+                    </label>
                 </div>
                 <button type="submit" class="btn btn-primary">送信する</button>
             </form>
+        </div>
+
+        <div class="contact-info">
+            <h2>その他の連絡方法</h2>
+            <p>メール以外にも、以下の方法でコンタクトを取ることができます：</p>
+            <ul>
+                <li><strong>ソーシャルメディア：</strong> 最新情報やクイックな質問はSNSからも受け付けています</li>
+                <li><strong>コミュニティフォーラム：</strong> 他のプレイヤーとの交流や情報共有の場も提供予定</li>
+                <li><strong>ニュースレター：</strong> 定期的な更新情報をメールで受け取ることができます</li>
+            </ul>
+        </div>
+
+        <div class="contact-info">
+            <h2>運営会社情報</h2>
+            <p><strong>サイト名：</strong> kontextlora.net</p>
+            <p><strong>運営開始：</strong> 2020年</p>
+            <p><strong>代表者：</strong> kontextlora.net 運営チーム</p>
+            <p><strong>事業内容：</strong> オンラインゲームプラットフォームの運営、ゲーム関連コンテンツの提供</p>
+            <p><strong>所在地：</strong> 日本国内（詳細はお問い合わせください）</p>
         </div>
         
                 </div>
@@ -157,19 +213,33 @@
         }
         
         .form-group input,
-        .form-group textarea {
+        .form-group textarea,
+        .form-group select {
             width: 100%;
             padding: 0.8rem;
             border: 2px solid var(--border);
             border-radius: 8px;
             font-size: 1rem;
             transition: border-color 0.3s ease;
+            font-family: 'Noto Sans JP', sans-serif;
         }
         
         .form-group input:focus,
-        .form-group textarea:focus {
+        .form-group textarea:focus,
+        .form-group select:focus {
             border-color: var(--primary-color);
             outline: none;
+        }
+        
+        .form-group input[type="checkbox"] {
+            width: auto;
+            margin-right: 0.5rem;
+        }
+        
+        .form-group label:has(input[type="checkbox"]) {
+            display: flex;
+            align-items: center;
+            font-weight: 400;
         }
         
         @media (max-width: 768px) {

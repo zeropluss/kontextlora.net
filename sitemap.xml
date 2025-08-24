@@ -3,7 +3,7 @@
     <!-- Homepage -->
     <url>
         <loc>https://kontextlora.net/</loc>
-        <lastmod>2024-08-23</lastmod>
+        <lastmod>2024-08-24</lastmod>
         <changefreq>daily</changefreq>
         <priority>1.0</priority>
     </url>
@@ -11,7 +11,7 @@
     <!-- Games Section -->
     <url>
         <loc>https://kontextlora.net/games/</loc>
-        <lastmod>2024-08-23</lastmod>
+        <lastmod>2024-08-24</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
@@ -19,7 +19,7 @@
     <!-- Blog Section -->
     <url>
         <loc>https://kontextlora.net/blog/</loc>
-        <lastmod>2024-08-23</lastmod>
+        <lastmod>2024-08-24</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.9</priority>
     </url>
@@ -27,30 +27,44 @@
     <!-- Essential Pages -->
     <url>
         <loc>https://kontextlora.net/about.html</loc>
-        <lastmod>2024-08-23</lastmod>
+        <lastmod>2024-08-24</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
     
     <url>
         <loc>https://kontextlora.net/contact.html</loc>
-        <lastmod>2024-08-23</lastmod>
+        <lastmod>2024-08-24</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
     
     <url>
         <loc>https://kontextlora.net/privacy-policy.html</loc>
-        <lastmod>2024-08-23</lastmod>
+        <lastmod>2024-08-24</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.3</priority>
     </url>
     
     <url>
         <loc>https://kontextlora.net/terms-of-service.html</loc>
-        <lastmod>2024-08-23</lastmod>
+        <lastmod>2024-08-24</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.3</priority>
+    </url>
+    
+    <url>
+        <loc>https://kontextlora.net/cookie-policy.html</loc>
+        <lastmod>2024-08-24</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.3</priority>
+    </url>
+    
+    <url>
+        <loc>https://kontextlora.net/sitemap.html</loc>
+        <lastmod>2024-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.4</priority>
     </url>
     
     <!-- Game Pages -->
@@ -195,6 +209,27 @@
     </url>
     
     <!-- Blog Articles -->
+    <url>
+        <loc>https://kontextlora.net/blog/retro-gaming-renaissance.html</loc>
+        <lastmod>2024-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    
+    <url>
+        <loc>https://kontextlora.net/blog/cloud-gaming-future.html</loc>
+        <lastmod>2024-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    
+    <url>
+        <loc>https://kontextlora.net/blog/esports-mental-health.html</loc>
+        <lastmod>2024-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    
     <url>
         <loc>https://kontextlora.net/blog/gaming-trends-2024.html</loc>
         <lastmod>2024-08-23</lastmod>
