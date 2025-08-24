@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="kontextlora.net - 無料オンラインゲーム一覧。アクション、パズル、教育ゲームなど豊富なカテゴリから選択">
+    <meta name="keywords" content="無料ゲーム, オンラインゲーム, アクションゲーム, パズルゲーム, 教育ゲーム">
+    <title>ゲーム一覧 | kontextlora.net</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <a href="../" class="nav-logo-link">🎮 kontextlora.net</a>
+                </div>
+                <div class="nav-menu" id="nav-menu">
+                    <a href="../" class="nav-link">ホーム</a>
+                    <a href="./" class="nav-link active">ゲーム</a>
+                    <a href="../blog/" class="nav-link">ブログ</a>
+                    <a href="../about.html" class="nav-link">サイトについて</a>
+                    <a href="../contact.html" class="nav-link">お問い合わせ</a>
+                </div>
+                <div class="nav-toggle" id="nav-toggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title">ゲーム一覧</h1>
+                <p class="page-description">お気に入りのゲームを見つけて、今すぐプレイしましょう！</p>
+            </div>
+        </section>
+
+        <section class="games-section">
+            <div class="container">
+                <div class="games-filter">
+                    <h3>カテゴリーで絞り込み</h3>
+                    <div class="filter-buttons">
+                        <button class="filter-btn active" data-category="all">すべて</button>
+                        <button class="filter-btn" data-category="action">アクション</button>
+                        <button class="filter-btn" data-category="puzzle">パズル</button>
+                        <button class="filter-btn" data-category="educational">教育</button>
+                        <button class="filter-btn" data-category="arcade">アーケード</button>
+                        <button class="filter-btn" data-category="casual">カジュアル</button>
+                    </div>
+                </div>
+
+                <div class="games-grid" id="games-grid">
+                    <div class="game-card" data-category="retro">
+                        <div class="game-image">🤖</div>
+                        <h3 class="game-title">Robo Tracker</h3>
+                        <p class="game-description">ヒーローロボットとして侵略と戦い、トラップに満ちた危険なレベルをナビゲート。</p>
+                        <div class="game-meta">
+                            <span class="game-category">レトロ</span>
+                            <span class="game-rating">⭐ 4.2</span>
+                        </div>
+                        <a href="robo-tracker.html" class="game-link">プレイする</a>
+                    </div>
+
+                    <div class="game-card" data-category="action">
+                        <div class="game-image">🧙‍♂️</div>
+                        <h3 class="game-title">Spell Caster IO</h3>
+                        <p class="game-description">魔法のオーブを戦略的に集めて組み合わせ、強力な呪文を解き放つ。</p>
+                        <div class="game-meta">
+                            <span class="game-category">アクション</span>
+                            <span class="game-rating">⭐ 4.5</span>
+                        </div>
+                        <a href="spell-caster-io.html" class="game-link">プレイする</a>
+                    </div>
+
+                    <div class="game-card" data-category="puzzle">
+                        <div class="game-image">🧩</div>
+                        <h3 class="game-title">Wood Blocks Jam</h3>
+                        <p class="game-description">色鮮やかな木製ブロックを戦略的にマッチさせる心安らぐパズル体験。</p>
+                        <div class="game-meta">
+                            <span class="game-category">パズル</span>
+                            <span class="game-rating">⭐ 4.3</span>
+                        </div>
+                        <a href="wood-blocks-jam.html" class="game-link">プレイする</a>
+                    </div>
+
+                    <div class="game-card" data-category="educational">
+                        <div class="game-image">🥕</div>
+                        <h3 class="game-title">Veggie Friends</h3>
+                        <p class="game-description">陽気な野菜の仲間たちと一緒に教育的な冒険に出かけよう！</p>
+                        <div class="game-meta">
+                            <span class="game-category">教育</span>
+                            <span class="game-rating">⭐ 4.6</span>
+                        </div>
+                        <a href="veggie-friends.html" class="game-link">プレイする</a>
+                    </div>
+
+                    <div class="game-card" data-category="educational">
+                        <div class="game-image">🔢</div>
+                        <h3 class="game-title">Number Quest Game</h3>
+                        <p class="game-description">数字をマッチし、時間と競走し、カラフルなステージでスキルをマスター。</p>
+                        <div class="game-meta">
+                            <span class="game-category">教育</span>
+                            <span class="game-rating">⭐ 4.1</span>
+                        </div>
+                        <a href="number-quest-game.html" class="game-link">プレイする</a>
+                    </div>
+
+                    <div class="game-card" data-category="action">
+                        <div class="game-image">❄️</div>
+                        <h3 class="game-title">Tung Tung Sahur Snow Arena</h3>
+                        <p class="game-description">雪のアリーナでの凍った対決で友達を氷の水に押し込もう！</p>
+                        <div class="game-meta">
+                            <span class="game-category">アクション</span>
+                            <span class="game-rating">⭐ 4.0</span>
+                        </div>
+                        <a href="tung-tung-sahur-snow-arena.html" class="game-link">プレイする</a>
+                    </div>
+
+                    <div class="game-card" data-category="action">
+                        <div class="game-image">🌋</div>
+                        <h3 class="game-title">Italian Brainrot Survival Arena</h3>
+                        <p class="game-description">危険な溶岩洞窟を戦い抜き、対戦相手を燃える深淵に押し込もう。</p>
+                        <div class="game-meta">
+                            <span class="game-category">アクション</span>
+                            <span class="game-rating">⭐ 4.2</span>
+                        </div>
+                        <a href="italian-brainrot-survival-arena.html" class="game-link">プレイする</a>
+                    </div>
+
+                    <div class="game-card" data-category="action">
+                        <div class="game-image">🎮</div>
+                        <h3 class="game-title">Sprunki Squid Gaming</h3>
+                        <p class="game-description">友達とスリリングなサバイバル対決で緑信号赤信号のリズムに合わせてダッシュ。</p>
+                        <div class="game-meta">
+                            <span class="game-category">アクション</span>
+                            <span class="game-rating">⭐ 4.4</span>
+                        </div>
+                        <a href="sprunki-squid-gaming.html" class="game-link">プレイする</a>
+                    </div>
+
+                    <div class="game-card" data-category="action">
+                        <div class="game-image">⚔️</div>
+                        <h3 class="game-title">Mission Kill Italian Brainrot</h3>
+                        <p class="game-description">Tung Tungと一緒に敵の波に対する絶え間ない探求に参加しよう。</p>
+                        <div class="game-meta">
+                            <span class="game-category">アクション</span>
+                            <span class="game-rating">⭐ 4.3</span>
+                        </div>
+                        <a href="mission-kill-italian-brainrot.html" class="game-link">プレイする</a>
+                    </div>
+
+                    <div class="game-card" data-category="puzzle">
+                        <div class="game-image">🦁</div>
+                        <h3 class="game-title">Safari Match</h3>
+                        <p class="game-description">活気あるサファリをナビゲートし、カラフルなタイルを交換してマッチング。</p>
+                        <div class="game-meta">
+                            <span class="game-category">パズル</span>
+                            <span class="game-rating">⭐ 4.1</span>
+                        </div>
+                        <a href="safari-match.html" class="game-link">プレイする</a>
+                    </div>
+
+                    <div class="game-card" data-category="action">
+                        <div class="game-image">💥</div>
+                        <h3 class="game-title">Brainrot Tung Sahur Battle</h3>
+                        <p class="game-description">TralleroとTung Tungの間の激しい決闘に飛び込もう。</p>
+                        <div class="game-meta">
+                            <span class="game-category">アクション</span>
+                            <span class="game-rating">⭐ 4.0</span>
+                        </div>
+                        <a href="brainrot-tung-sahur-battle.html" class="game-link">プレイする</a>
+                    </div>
+
+                    <div class="game-card" data-category="arcade">
+                        <div class="game-image">😠</div>
+                        <h3 class="game-title">Angry Balls - Demolition</h3>
+                        <p class="game-description">スリングショットの精度で混沌を解き放ち、爆発的なレベルをナビゲート。</p>
+                        <div class="game-meta">
+                            <span class="game-category">アーケード</span>
+                            <span class="game-rating">⭐ 4.4</span>
+                        </div>
+                        <a href="angry-balls.html" class="game-link">プレイする</a>
+                    </div>
+
+                    <div class="game-card" data-category="puzzle">
+                        <div class="game-image">🔗</div>
+                        <h3 class="game-title">Move the Rubber Bands Logic puzzle</h3>
+                        <p class="game-description">ゴムバンドを戦略的に正しい場所に配置する頭を悩ませるパズル。</p>
+                        <div class="game-meta">
+                            <span class="game-category">パズル</span>
+                            <span class="game-rating">⭐ 4.2</span>
+                        </div>
+                        <a href="move-the-rubber-bands-logic-puzzle.html" class="game-link">プレイする</a>
+                    </div>
+
+                    <div class="game-card" data-category="casual">
+                        <div class="game-image">🐔</div>
+                        <h3 class="game-title">Trallero Tung Tung Chicken</h3>
+                        <p class="game-description">TralleroまたはTung Sahurとして友達と競争し、逃げる鶏を捕まえよう。</p>
+                        <div class="game-meta">
+                            <span class="game-category">カジュアル</span>
+                            <span class="game-rating">⭐ 4.2</span>
+                        </div>
+                        <a href="trallero-tung-tung-chicken.html" class="game-link">プレイする</a>
+                    </div>
+
+                    <div class="game-card" data-category="action">
+                        <div class="game-image">⏰</div>
+                        <h3 class="game-title">Time Master</h3>
+                        <p class="game-description">時間そのものをコントロールし、すべての動きが重要な世界で時間の芸術をマスター。</p>
+                        <div class="game-meta">
+                            <span class="game-category">アクション</span>
+                            <span class="game-rating">⭐ 4.7</span>
+                        </div>
+                        <a href="time-master.html" class="game-link">プレイする</a>
+                    </div>
+
+                    <div class="game-card" data-category="arcade">
+                        <div class="game-image">🏹</div>
+                        <h3 class="game-title">Emotional Damage</h3>
+                        <p class="game-description">感情バルーン絵文字を破裂させる禅のようなバルーンポッピング体験。</p>
+                        <div class="game-meta">
+                            <span class="game-category">アーケード</span>
+                            <span class="game-rating">⭐ 4.3</span>
+                        </div>
+                        <a href="emotional-damage.html" class="game-link">プレイする</a>
+                    </div>
+
+                    <div class="game-card" data-category="puzzle">
+                        <div class="game-image">🍎</div>
+                        <h3 class="game-title">Creature Quest</h3>
+                        <p class="game-description">魅力的なクリーチャーを食事に導く楽しいパズル、戦略的なロープカッティング。</p>
+                        <div class="game-meta">
+                            <span class="game-category">パズル</span>
+                            <span class="game-rating">⭐ 4.1</span>
+                        </div>
+                        <a href="creature-quest.html" class="game-link">プレイする</a>
+                    </div>
+
+                    <div class="game-card" data-category="arcade">
+                        <div class="game-image">🍄</div>
+                        <h3 class="game-title">Mushroom Raid</h3>
+                        <p class="game-description">活気あるトレイルを駆け抜け、追いかけるモンスターを出し抜こう。</p>
+                        <div class="game-meta">
+                            <span class="game-category">アーケード</span>
+                            <span class="game-rating">⭐ 4.2</span>
+                        </div>
+                        <a href="mushroom-raid.html" class="game-link">プレイする</a>
+                    </div>
+
+                    <div class="game-card" data-category="action">
+                        <div class="game-image">👻</div>
+                        <h3 class="game-title">Haunted Brainrot 3D</h3>
+                        <p class="game-description">不気味なパズルと隠密操作が唯一の味方となる悪夢のような脱出チャレンジ。</p>
+                        <div class="game-meta">
+                            <span class="game-category">アクション</span>
+                            <span class="game-rating">⭐ 4.0</span>
+                        </div>
+                        <a href="haunted-brainrot-3d.html" class="game-link">プレイする</a>
+                    </div>
+
+                    <div class="game-card" data-category="action">
+                        <div class="game-image">🎯</div>
+                        <h3 class="game-title">Squid Game Craft Sahur</h3>
+                        <p class="game-description">疑惑と戦略のブロック世界で赤信号緑信号のような致命的な幼年期ゲームに参加。</p>
+                        <div class="game-meta">
+                            <span class="game-category">アクション</span>
+                            <span class="game-rating">⭐ 4.3</span>
+                        </div>
+                        <a href="squid-game-craft-sahur.html" class="game-link">プレイする</a>
+                    </div>
+                </div>
+
+                <div class="load-more">
+                    <button class="btn btn-primary" id="load-more-btn">もっと見る</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">🎮 kontextlora.net</h3>
+                    <p class="footer-description">最高の無料オンラインゲーム体験をお届けします。</p>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-subtitle">ゲーム</h4>
+                    <ul class="footer-links">
+                        <li><a href="./">すべてのゲーム</a></li>
+                        <li><a href="?category=action">アクション</a></li>
+                        <li><a href="?category=puzzle">パズル</a></li>
+                        <li><a href="?category=educational">教育</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-subtitle">情報</h4>
+                    <ul class="footer-links">
+                        <li><a href="../about.html">サイトについて</a></li>
+                        <li><a href="../contact.html">お問い合わせ</a></li>
+                        <li><a href="../blog/">ブログ</a></li>
+                        <li><a href="../sitemap.html">サイトマップ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-subtitle">法的情報</h4>
+                    <ul class="footer-links">
+                        <li><a href="../privacy-policy.html">プライバシーポリシー</a></li>
+                        <li><a href="../terms-of-service.html">利用規約</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 kontextlora.net. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+    <script>
+        // Game filtering functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const gameCards = document.querySelectorAll('.game-card');
+            
+            filterButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    const category = button.getAttribute('data-category');
+                    
+                    // Update active button
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    button.classList.add('active');
+                    
+                    // Filter games
+                    gameCards.forEach(card => {
+                        if (category === 'all' || card.getAttribute('data-category') === category) {
+                            card.style.display = 'block';
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+    <style>
+        .page-header {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 80px 0 60px;
+            text-align: center;
+        }
+        
+        .page-title {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            color: white;
+        }
+        
+        .page-description {
+            font-size: 1.2rem;
+            color: rgba(255, 255, 255, 0.9);
+        }
+        
+        .games-filter {
+            margin-bottom: 3rem;
+        }
+        
+        .filter-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 1rem;
+        }
+        
+        .filter-btn {
+            padding: 8px 16px;
+            border: 2px solid var(--primary-color);
+            background: transparent;
+            color: var(--primary-color);
+            border-radius: 20px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: var(--primary-color);
+            color: white;
+        }
+        
+        .game-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 1rem 0;
+            font-size: 0.9rem;
+        }
+        
+        .game-category {
+            background: var(--accent);
+            color: white;
+            padding: 4px 8px;
+            border-radius: 12px;
+            font-size: 0.8rem;
+        }
+        
+        .game-rating {
+            color: var(--text-secondary);
+        }
+        
+        .load-more {
+            text-align: center;
+            margin-top: 3rem;
+        }
+        
+        @media (max-width: 768px) {
+            .page-title {
+                font-size: 2rem;
+            }
+            
+            .filter-buttons {
+                gap: 0.5rem;
+            }
+            
+            .filter-btn {
+                padding: 6px 12px;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</body>
+</html>

@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+
+# Block access to admin and private directories
+Disallow: /admin/
+Disallow: /private/
+Disallow: /*.css
+Disallow: /*.js
+
+# Allow access to all games and blog content
+Allow: /games/
+Allow: /blog/
+
+# Sitemap location
+Sitemap: https://kontextlora.net/sitemap.xml
+
+# Crawl-delay for respectful crawling
+Crawl-delay: 1
