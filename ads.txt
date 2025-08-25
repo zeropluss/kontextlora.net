@@ -1,0 +1,12 @@
+# ads.txt file for kontextlora.net
+# This file indicates authorized digital sellers for this domain
+# For Google AdSense compliance and programmatic advertising
+
+# Google AdSense
+google.com, pub-1234567890123456, DIRECT, f08c47fec0942fa0
+
+# Additional authorized sellers can be added here
+# Format: domain, publisher_id, DIRECT/RESELLER, certification_authority_id
+
+# Updated: 2024-01-29
+# Contact: admin@kontextlora.net
