@@ -1,0 +1,732 @@
+/* Kontextlora Gaming Hub - Responsive Stylesheet */
+/* Mobile-first responsive design with adaptive layouts */
+
+/* Tablet Portrait and Mobile Landscape */
+@media screen and (max-width: 1024px) {
+    /* Reduce spacing slightly */
+    :root {
+        --spacing-xxl: 2.5rem;
+        --spacing-xl: 1.5rem;
+    }
+    
+    /* Container adjustments */
+    .container {
+        padding: 0 var(--spacing-lg);
+    }
+    
+    /* Hero section adjustments */
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .hero-stats {
+        grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+        gap: var(--spacing-md);
+    }
+    
+    .stat-number {
+        font-size: 2rem;
+    }
+    
+    /* Games grid responsive */
+    .games-grid {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: var(--spacing-lg);
+    }
+    
+    /* Categories grid */
+    .categories-grid {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: var(--spacing-lg);
+    }
+    
+    /* Game info layout */
+    .game-info {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-lg);
+    }
+    
+    /* Popular games grid */
+    .popular-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-md);
+    }
+    
+    /* Related games grid */
+    .related-games-grid {
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: var(--spacing-md);
+    }
+    
+    /* Benefits grid */
+    .benefits-grid {
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: var(--spacing-md);
+    }
+    
+    /* Community stats */
+    .community-stats {
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+        gap: var(--spacing-md);
+    }
+    
+    /* Guide categories */
+    .guides-categories {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-lg);
+    }
+    
+    /* Footer content */
+    .footer-content {
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: var(--spacing-lg);
+    }
+    
+    /* CTA benefits */
+    .cta-benefits {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--spacing-md);
+    }
+}
+
+/* Mobile Portrait */
+@media screen and (max-width: 768px) {
+    /* Further reduce spacing for mobile */
+    :root {
+        --spacing-xxl: 2rem;
+        --spacing-xl: 1.25rem;
+    }
+    
+    /* Container mobile adjustments */
+    .container {
+        padding: 0 var(--spacing-md);
+    }
+    
+    /* Mobile navigation */
+    .nav-menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+        flex-direction: column;
+        padding: var(--spacing-md);
+        box-shadow: var(--shadow-lg);
+        z-index: 1000;
+    }
+    
+    .nav-menu.active {
+        display: flex;
+    }
+    
+    .nav-menu li {
+        margin-bottom: var(--spacing-sm);
+    }
+    
+    .nav-menu a {
+        display: block;
+        padding: var(--spacing-sm);
+        text-align: center;
+        border-radius: var(--radius-md);
+    }
+    
+    .hamburger {
+        display: flex;
+    }
+    
+    /* Mobile hamburger animation */
+    .hamburger.active span:nth-child(1) {
+        transform: rotate(45deg) translate(5px, 5px);
+    }
+    
+    .hamburger.active span:nth-child(2) {
+        opacity: 0;
+    }
+    
+    .hamburger.active span:nth-child(3) {
+        transform: rotate(-45deg) translate(7px, -6px);
+    }
+    
+    /* Typography mobile adjustments */
+    h1 {
+        font-size: 2rem;
+    }
+    
+    h2 {
+        font-size: 1.5rem;
+    }
+    
+    h3 {
+        font-size: 1.25rem;
+    }
+    
+    /* Hero mobile */
+    .hero-title {
+        font-size: 2rem;
+        margin-bottom: var(--spacing-md);
+    }
+    
+    .hero-description,
+    .hero-extended,
+    .hero-detailed {
+        font-size: 1rem;
+    }
+    
+    .hero-stats {
+        grid-template-columns: repeat(3, 1fr);
+        gap: var(--spacing-sm);
+        margin: var(--spacing-xl) 0;
+    }
+    
+    .stat-number {
+        font-size: 1.5rem;
+    }
+    
+    .stat-label {
+        font-size: 0.875rem;
+    }
+    
+    .hero-cta {
+        flex-direction: column;
+        align-items: center;
+        gap: var(--spacing-sm);
+    }
+    
+    .hero-cta .btn {
+        width: 100%;
+        max-width: 280px;
+    }
+    
+    /* Section mobile */
+    .section-title {
+        font-size: 1.75rem;
+    }
+    
+    .section-intro {
+        font-size: 1rem;
+    }
+    
+    /* Games grid mobile */
+    .games-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-md);
+    }
+    
+    .game-card {
+        max-width: 400px;
+        margin: 0 auto;
+    }
+    
+    /* Categories mobile */
+    .categories-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-md);
+    }
+    
+    .category-card {
+        text-align: center;
+        padding: var(--spacing-lg);
+    }
+    
+    .category-icon {
+        font-size: 2.5rem;
+    }
+    
+    /* Game page mobile */
+    .game-title {
+        font-size: 1.75rem;
+        text-align: left;
+    }
+    
+    .game-meta {
+        justify-content: flex-start;
+        gap: var(--spacing-sm);
+    }
+    
+    .game-meta span {
+        font-size: 0.75rem;
+        padding: var(--spacing-xs);
+    }
+    
+    .game-wrapper {
+        padding: var(--spacing-md);
+    }
+    
+    .game-description {
+        padding: var(--spacing-lg);
+    }
+    
+    .game-description h2 {
+        font-size: 1.5rem;
+    }
+    
+    .game-description h3 {
+        font-size: 1.25rem;
+    }
+    
+    .game-controls {
+        flex-direction: column;
+        gap: var(--spacing-sm);
+    }
+    
+    .btn-fullscreen,
+    .btn-refresh {
+        width: 100%;
+        font-size: 0.875rem;
+    }
+    
+    /* Related games mobile */
+    .related-games-grid {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: var(--spacing-sm);
+    }
+    
+    .related-game img {
+        height: 120px;
+    }
+    
+    /* Popular games mobile */
+    .popular-game {
+        flex-direction: column;
+        text-align: center;
+        gap: var(--spacing-md);
+    }
+    
+    .game-rank {
+        font-size: 1.5rem;
+        min-width: auto;
+    }
+    
+    .game-preview img {
+        width: 60px;
+        height: 60px;
+    }
+    
+    /* News grid mobile */
+    .news-grid {
+        gap: var(--spacing-lg);
+    }
+    
+    .news-item {
+        padding: var(--spacing-lg);
+    }
+    
+    /* Updates list mobile */
+    .update-item {
+        flex-direction: column;
+        text-align: center;
+        gap: var(--spacing-md);
+    }
+    
+    .update-icon {
+        font-size: 1.5rem;
+        min-width: auto;
+    }
+    
+    /* Community mobile */
+    .community-stats {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-md);
+    }
+    
+    .stat-card {
+        padding: var(--spacing-lg);
+    }
+    
+    .benefits-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-md);
+    }
+    
+    /* Advantage items mobile */
+    .advantage-header {
+        padding: var(--spacing-md);
+    }
+    
+    .advantage-content {
+        padding: var(--spacing-lg);
+    }
+    
+    /* CTA mobile */
+    .cta-title {
+        font-size: 2rem;
+    }
+    
+    .cta-benefits {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-md);
+    }
+    
+    .cta-buttons {
+        flex-direction: column;
+        gap: var(--spacing-sm);
+    }
+    
+    .cta-buttons .btn {
+        width: 100%;
+        max-width: 280px;
+    }
+    
+    /* Footer mobile */
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-lg);
+        text-align: center;
+    }
+    
+    .footer-section {
+        margin-bottom: var(--spacing-lg);
+    }
+    
+    /* Form elements mobile */
+    input, textarea, select {
+        font-size: 16px; /* Prevents zoom on iOS */
+    }
+    
+    /* Button mobile adjustments */
+    .btn {
+        padding: var(--spacing-sm) var(--spacing-md);
+        font-size: 0.9rem;
+    }
+    
+    .btn.large {
+        padding: var(--spacing-md) var(--spacing-lg);
+        font-size: 1rem;
+    }
+}
+
+/* Extra Small Mobile Phones */
+@media screen and (max-width: 480px) {
+    /* Further mobile optimizations */
+    :root {
+        --spacing-xxl: 1.5rem;
+        --spacing-xl: 1rem;
+    }
+    
+    .container {
+        padding: 0 var(--spacing-sm);
+    }
+    
+    /* Typography extra small */
+    h1 {
+        font-size: 1.75rem;
+    }
+    
+    h2 {
+        font-size: 1.25rem;
+    }
+    
+    .hero-title {
+        font-size: 1.75rem;
+    }
+    
+    .section-title {
+        font-size: 1.5rem;
+    }
+    
+    .game-title {
+        font-size: 1.5rem;
+    }
+    
+    /* Hero extra small */
+    .hero-stats {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-md);
+        text-align: center;
+    }
+    
+    .stat-item {
+        padding: var(--spacing-md);
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: var(--radius-md);
+    }
+    
+    /* Game meta mobile */
+    .game-meta {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--spacing-xs);
+    }
+    
+    /* Cards extra small */
+    .game-card,
+    .category-card,
+    .news-item {
+        margin: 0;
+    }
+    
+    .category-card {
+        padding: var(--spacing-md);
+    }
+    
+    .category-icon {
+        font-size: 2rem;
+        margin-bottom: var(--spacing-sm);
+    }
+    
+    /* Game wrapper extra small */
+    .game-wrapper {
+        padding: var(--spacing-sm);
+    }
+    
+    .game-description {
+        padding: var(--spacing-md);
+    }
+    
+    .game-sidebar .game-details,
+    .game-sidebar .game-tags {
+        padding: var(--spacing-md);
+    }
+    
+    /* Related games extra small */
+    .related-games-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    /* CTA extra small */
+    .cta-title {
+        font-size: 1.75rem;
+    }
+    
+    .cta-section {
+        padding: var(--spacing-xl) 0;
+    }
+    
+    /* Navigation extra small */
+    .logo {
+        font-size: 1.5rem;
+    }
+    
+    .tagline {
+        font-size: 0.75rem;
+    }
+}
+
+/* Large Desktop Optimizations */
+@media screen and (min-width: 1200px) {
+    /* Wider containers for large screens */
+    .container {
+        max-width: 1400px;
+    }
+    
+    /* Larger hero on big screens */
+    .hero-title {
+        font-size: 3.5rem;
+    }
+    
+    .hero-stats {
+        grid-template-columns: repeat(3, 1fr);
+        gap: var(--spacing-xl);
+        max-width: 800px;
+        margin: var(--spacing-xxl) auto;
+    }
+    
+    /* Games grid large screens */
+    .games-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: var(--spacing-xl);
+    }
+    
+    /* Categories large screens */
+    .categories-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: var(--spacing-xl);
+    }
+    
+    /* Game page large screens */
+    .game-info {
+        grid-template-columns: 2fr 1fr;
+        gap: var(--spacing-xxl);
+    }
+    
+    /* Related games large */
+    .related-games-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: var(--spacing-lg);
+    }
+    
+    /* Popular games large */
+    .popular-grid {
+        grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+        gap: var(--spacing-lg);
+    }
+    
+    /* Benefits grid large */
+    .benefits-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: var(--spacing-lg);
+    }
+    
+    /* Community stats large */
+    .community-stats {
+        grid-template-columns: repeat(3, 1fr);
+        gap: var(--spacing-lg);
+    }
+    
+    /* News grid large */
+    .news-grid {
+        grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+        gap: var(--spacing-xl);
+    }
+}
+
+/* Landscape Mobile Specific */
+@media screen and (max-height: 480px) and (orientation: landscape) {
+    .hero-section {
+        padding: var(--spacing-xl) 0;
+    }
+    
+    .hero-stats {
+        margin: var(--spacing-lg) 0;
+    }
+    
+    section {
+        padding: var(--spacing-xl) 0;
+    }
+    
+    .cta-section {
+        padding: var(--spacing-xl) 0;
+    }
+}
+
+/* High DPI / Retina Display Optimizations */
+@media screen and (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    /* Sharper text rendering */
+    body {
+        -webkit-font-smoothing: subpixel-antialiased;
+    }
+    
+    /* Thinner borders on high DPI */
+    .game-card,
+    .category-card {
+        border-width: 0.5px;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .site-header,
+    .site-footer,
+    .game-controls,
+    .hamburger,
+    .nav-menu,
+    .cta-section,
+    .ad-space {
+        display: none !important;
+    }
+    
+    body {
+        font-size: 12pt;
+        line-height: 1.4;
+        color: black;
+        background: white;
+    }
+    
+    .container {
+        max-width: none;
+        padding: 0;
+    }
+    
+    h1, h2, h3 {
+        color: black;
+        page-break-after: avoid;
+    }
+    
+    .game-description,
+    .category-card {
+        page-break-inside: avoid;
+    }
+}
+
+/* Dark Mode Support (for future implementation) */
+@media (prefers-color-scheme: dark) {
+    /* Users who prefer dark mode get slightly different accent colors */
+    :root {
+        --color-accent: #FF7F50;
+    }
+}
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+    .game-card,
+    .category-card,
+    .btn,
+    .popular-game,
+    .related-game {
+        transition: none;
+    }
+    
+    .game-card:hover,
+    .category-card:hover {
+        transform: none;
+    }
+    
+    .game-image img {
+        transition: none;
+    }
+    
+    .game-card:hover .game-image img,
+    .related-game:hover img {
+        transform: none;
+    }
+}
+
+/* Focus Improvements for Keyboard Navigation */
+@media (min-width: 768px) {
+    .nav-menu a:focus,
+    .btn:focus,
+    .game-card:focus,
+    .category-card:focus {
+        outline: 3px solid var(--color-accent);
+        outline-offset: 2px;
+    }
+}
+
+/* Hover Improvements for Non-Touch Devices */
+@media (hover: hover) and (pointer: fine) {
+    .game-overlay {
+        opacity: 0;
+        transition: opacity var(--transition-normal);
+    }
+    
+    .game-card:hover .game-overlay {
+        opacity: 1;
+    }
+    
+    .btn:hover {
+        transform: translateY(-2px);
+    }
+}
+
+/* Touch Device Optimizations */
+@media (hover: none) and (pointer: coarse) {
+    /* Always show play button on touch devices */
+    .game-overlay {
+        opacity: 1;
+        background: rgba(106, 13, 173, 0.6);
+    }
+    
+    /* Larger touch targets */
+    .btn,
+    .nav-menu a {
+        min-height: 44px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    /* Remove hover effects that don't work well on touch */
+    .game-card,
+    .category-card,
+    .popular-game,
+    .related-game {
+        transition: none;
+    }
+    
+    /* Ensure tap targets are large enough */
+    .game-controls button {
+        min-height: 44px;
+        min-width: 120px;
+    }
+}
