@@ -1,0 +1,25 @@
+# robots.txt for kontextlora.net
+# Gaming website with browser games, educational content, and reviews
+
+User-agent: *
+Allow: /
+
+# Allow crawling of all main content
+Allow: /games/
+Allow: /blog/
+Allow: /policies/
+
+# Prevent crawling of utility files and directories
+Disallow: /assets/
+Disallow: /*.py$
+Disallow: /*.json$
+Disallow: /*.md$
+
+# Sitemap location
+Sitemap: https://kontextlora.net/sitemap.xml
+
+# Ads.txt location for programmatic advertising
+# ads.txt: https://kontextlora.net/ads.txt
+
+# Crawl delay (optional, can be removed if causing issues)
+Crawl-delay: 1
